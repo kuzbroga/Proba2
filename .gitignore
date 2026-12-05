@@ -1,0 +1,30 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyCharm
+.idea/
+*.iml
+
+# Кэш pytest
+.pytest_cache/
+
+# Сборка PyInstaller
+build/
+dist/
+*.spec
+
+# База данных (не храним локальные данные в git)
+*.db
+*.sqlite
+harvest.db
+
+# ОС
+.DS_Store
+Thumbs.db
