@@ -4,27 +4,38 @@ venv/
 env/
 
 # Кэш Python
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Кэш Python
 __pycache__/
 *.py[cod]
 *.pyo
+*.pyd
 
-# PyCharm
-.idea/
-*.iml
-
-# Кэш pytest
-.pytest_cache/
-
-# Сборка PyInstaller
+# Сборочные артефакты (PyInstaller, cx_Freeze и т.п.)
 build/
 dist/
 *.spec
 
-# База данных (не храним локальные данные в git)
-*.db
-*.sqlite
-harvest.db
+# Временные файлы Qt (PySide6 / PyQt)
+*.qmlc
+*.jsc
+*.rcc
 
-# ОС
+# Логи и системные файлы
+*.log
 .DS_Store
 Thumbs.db
+
+# Файлы IDE
+.idea/
+.vscode/
+*.swp
+
+# Локальные базы данных
+*.db
+*.sqlite
+*.sqlite3
